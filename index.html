@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aether — Design, ship, and scale products that feel inevitable." />
+  <title>Aether — Build What Matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="aurora aurora-1" aria-hidden="true"></div>
+  <div class="aurora aurora-2" aria-hidden="true"></div>
+  <div class="aurora aurora-3" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#" class="logo">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Aether
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Sign in</a>
+        <a href="#" class="btn btn-primary">Start free</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" class="btn btn-primary">Start free</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Now in public beta — 12,000+ teams
+          </div>
+          <h1>
+            Build products that feel
+            <em>inevitable</em>
+          </h1>
+          <p class="hero-sub">
+            Aether unifies design, development, and deployment into one luminous workflow.
+            Ship faster. Iterate smarter. Delight everyone who touches your product.
+          </p>
+          <div class="hero-cta">
+            <a href="#" class="btn btn-primary btn-lg">
+              Get started free
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#showcase" class="btn btn-outline btn-lg">Watch demo</a>
+          </div>
+          <div class="hero-trust">
+            <div class="avatars" aria-hidden="true">
+              <span style="--i:0">A</span>
+              <span style="--i:1">M</span>
+              <span style="--i:2">K</span>
+              <span style="--i:3">S</span>
+            </div>
+            <p>Trusted by designers &amp; engineers at <strong>Stripe</strong>, <strong>Linear</strong>, <strong>Notion</strong></p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 0.15s">
+          <div class="dashboard">
+            <div class="dashboard-chrome">
+              <span></span><span></span><span></span>
+              <div class="dashboard-url">app.aether.io/workspace</div>
+            </div>
+            <div class="dashboard-body">
+              <aside class="dash-sidebar">
+                <div class="dash-nav-item active"></div>
+                <div class="dash-nav-item"></div>
+                <div class="dash-nav-item"></div>
+                <div class="dash-nav-item"></div>
+              </aside>
+              <div class="dash-main">
+                <div class="dash-header">
+                  <div class="dash-title"></div>
+                  <div class="dash-pill"></div>
+                </div>
+                <div class="dash-cards">
+                  <div class="dash-card dash-card-accent">
+                    <div class="dash-metric">98.4%</div>
+                    <div class="dash-label">Ship velocity</div>
+                    <div class="dash-spark"></div>
+                  </div>
+                  <div class="dash-card">
+                    <div class="dash-metric">2.1s</div>
+                    <div class="dash-label">Deploy time</div>
+                  </div>
+                  <div class="dash-card">
+                    <div class="dash-metric">847</div>
+                    <div class="dash-label">Components</div>
+                  </div>
+                </div>
+                <div class="dash-chart">
+                  <svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="rgba(45,212,191,0.35)"/>
+                        <stop offset="100%" stop-color="rgba(45,212,191,0)"/>
+                      </linearGradient>
+                    </defs>
+                    <path class="chart-area" d="M0,90 C40,80 60,40 100,55 S160,20 200,35 S280,70 320,45 S380,15 400,30 L400,120 L0,120 Z" fill="url(#chartGrad)"/>
+                    <path class="chart-line" d="M0,90 C40,80 60,40 100,55 S160,20 200,35 S280,70 320,45 S380,15 400,30" fill="none" stroke="url(#lineGrad)" stroke-width="2.5"/>
+                    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#2dd4bf"/>
+                      <stop offset="50%" stop-color="#8b5cf6"/>
+                      <stop offset="100%" stop-color="#f43f5e"/>
+                    </linearGradient>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="float-card float-card-1">
+              <span class="float-icon">✦</span>
+              <div>
+                <strong>Design synced</strong>
+                <small>3 collaborators online</small>
+              </div>
+            </div>
+            <div class="float-card float-card-2">
+              <span class="float-icon green">↑</span>
+              <div>
+                <strong>+34% conversion</strong>
+                <small>After A/B test #12</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee">
+          <span>Vercel</span><span>Figma</span><span>Framer</span><span>Raycast</span><span>Supabase</span><span>Resend</span>
+          <span>Vercel</span><span>Figma</span><span>Framer</span><span>Raycast</span><span>Supabase</span><span>Resend</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats container reveal">
+      <div class="stat">
+        <span class="stat-num" data-target="12000">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Teams worldwide</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="99">0</span><span class="stat-suffix">.9%</span>
+        <span class="stat-label">Uptime SLA</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="4">0</span><span class="stat-suffix">.8★</span>
+        <span class="stat-label">Average rating</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-target="2">0</span><span class="stat-suffix">M+</span>
+        <span class="stat-label">Deployments</span>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need.<br/>Nothing you don't.</h2>
+          <p>A thoughtfully crafted toolkit that removes friction at every step of the product lifecycle.</p>
+        </div>
+
+        <div class="bento reveal">
+          <article class="bento-item bento-large">
+            <div class="bento-glow"></div>
+            <div class="bento-content">
+              <span class="bento-icon">◈</span>
+              <h3>Unified design system</h3>
+              <p>Tokens, components, and documentation that stay in sync across Figma and code — automatically.</p>
+            </div>
+            <div class="bento-visual tokens">
+              <div class="token-row"><span class="token-swatch" style="background:#2dd4bf"></span><code>--accent-teal</code></div>
+              <div class="token-row"><span class="token-swatch" style="background:#8b5cf6"></span><code>--accent-violet</code></div>
+              <div class="token-row"><span class="token-swatch" style="background:#f43f5e"></span><code>--accent-rose</code></div>
+            </div>
+          </article>
+
+          <article class="bento-item">
+            <span class="bento-icon">⚡</span>
+            <h3>Instant previews</h3>
+            <p>Every commit gets a shareable preview URL in under two seconds.</p>
+          </article>
+
+          <article class="bento-item">
+            <span class="bento-icon">◎</span>
+            <h3>AI-assisted flows</h3>
+            <p>Generate variants, copy, and layouts from a single prompt — then refine by hand.</p>
+          </article>
+
+          <article class="bento-item bento-wide">
+            <span class="bento-icon">⬡</span>
+            <h3>Collaborative by default</h3>
+            <p>Comment, review, and approve without leaving the canvas. Real-time cursors, threaded discussions, and version history built in.</p>
+            <div class="collab-dots" aria-hidden="true">
+              <span style="--c:#2dd4bf; --x:10%; --y:30%"></span>
+              <span style="--c:#8b5cf6; --x:45%; --y:55%"></span>
+              <span style="--c:#f43f5e; --x:72%; --y:25%"></span>
+              <span style="--c:#fbbf24; --x:85%; --y:70%"></span>
+            </div>
+          </article>
+
+          <article class="bento-item">
+            <span class="bento-icon">⎋</span>
+            <h3>One-click deploy</h3>
+            <p>Push to production with confidence. Rollbacks, canaries, and observability included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase" id="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Showcase</span>
+          <h2>Loved by teams who<br/><em>ship daily</em></h2>
+        </div>
+
+        <div class="testimonials reveal">
+          <blockquote class="testimonial testimonial-featured">
+            <p>"We cut our release cycle from two weeks to two days. Aether didn't just speed us up — it changed how we think about building."</p>
+            <footer>
+              <div class="testimonial-avatar">JL</div>
+              <div>
+                <cite>Jordan Lee</cite>
+                <span>Head of Product, Meridian</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>"The design-to-code handoff finally feels seamless. Our designers and engineers actually enjoy working together now."</p>
+            <footer>
+              <div class="testimonial-avatar">SR</div>
+              <div>
+                <cite>Sofia Reyes</cite>
+                <span>Design Lead, Arcwave</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>"Best investment we made this year. The ROI showed up in the first month."</p>
+            <footer>
+              <div class="testimonial-avatar">DK</div>
+              <div>
+                <cite>Dev Kumar</cite>
+                <span>CTO, Stackline</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Pricing</span>
+          <h2>Simple, transparent plans</h2>
+          <p>Start free. Scale when you're ready. No hidden fees.</p>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <div class="price"><span class="currency">$</span>0<span class="period">/mo</span></div>
+            <p class="price-desc">For individuals exploring Aether</p>
+            <ul>
+              <li>3 projects</li>
+              <li>Basic design sync</li>
+              <li>Community support</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block">Get started</a>
+          </article>
+
+          <article class="price-card price-card-popular">
+            <div class="popular-badge">Most popular</div>
+            <h3>Pro</h3>
+            <div class="price"><span class="currency">$</span>29<span class="period">/mo</span></div>
+            <p class="price-desc">For growing teams shipping fast</p>
+            <ul>
+              <li>Unlimited projects</li>
+              <li>AI-assisted workflows</li>
+              <li>Priority deploys</li>
+              <li>Advanced analytics</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block">Start free trial</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Enterprise</h3>
+            <div class="price">Custom</div>
+            <p class="price-desc">For organizations at scale</p>
+            <ul>
+              <li>SSO &amp; SAML</li>
+              <li>Dedicated support</li>
+              <li>Custom SLAs</li>
+              <li>On-prem options</li>
+            </ul>
+            <a href="#" class="btn btn-outline btn-block">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions?<br/>We've got answers.</h2>
+        </div>
+
+        <div class="accordion reveal">
+          <details class="faq-item" open>
+            <summary>How is Aether different from other tools?</summary>
+            <p>Aether connects design, code, and deployment in one continuous flow — no more copy-pasting tokens or waiting on handoffs.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I migrate from my current stack?</summary>
+            <p>Yes. We offer importers for Figma, GitHub, and most major design systems. Most teams are fully migrated within a day.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there a free trial for Pro?</summary>
+            <p>Every Pro plan includes a 14-day free trial with full access. No credit card required to start.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How secure is my data?</summary>
+            <p>SOC 2 Type II certified, encrypted at rest and in transit, with granular access controls and audit logs.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-inner reveal">
+        <h2>Ready to build something<br/><em>extraordinary?</em></h2>
+        <p>Join thousands of teams already shipping with Aether.</p>
+        <a href="#" class="btn btn-primary btn-lg">
+          Start building — it's free
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          Aether
+        </a>
+        <p>Design, ship, and scale products that feel inevitable.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Changelog</a>
+        <a href="#">Docs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Aether, Inc. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="GitHub">⌘</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
